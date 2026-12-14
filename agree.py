@@ -1,5 +1,3 @@
-import utils.transport
-import utils.session
 s= input("Do you agree?")
 
 if s.lower in ["Y", "yes"]:
